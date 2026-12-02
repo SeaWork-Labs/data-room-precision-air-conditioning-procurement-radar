@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "机房精密空调招投标商机雷达【精选】"
+display_name_en: "Data Room Precision Air Conditioning Procurement Radar"
+short_description: "精选机房精密空调整机、安装改造、扩容与维保商机"
+description: "精选机房精密空调招采线索，按机房场景和精密温湿度控制证据区分明确命中、待核验候选与普通舒适性空调/泛暖通噪声；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $data-room-precision-air-conditioning-procurement-radar 精选机房精密空调招投标商机，保留设备类型、环境控制和安装服务范围的核验状态。"
+examples_zh:
+  - "精选全国近30天机房精密空调采购项目，先看第1页。"
+  - "查江苏数据中心列间空调、恒温恒湿空调和精密空调改造商机。"
+  - "分析近6个月机房精密空调中标线索，说明样本和金额口径。"
+examples_en:
+  - "Curate nationwide data room precision air conditioning procurements from the past 30 days, starting with page one."
+  - "Find data center in-row cooling, close-control air conditioning and retrofit opportunities in Jiangsu."
+  - "Analyze six months of data room precision cooling awards and state the sample and amount basis."
+interface:
+  display_name: "机房精密空调招投标商机雷达【精选】"
+  short_description: "精选机房精密空调整机、安装改造、扩容与维保商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-room-precision-air-conditioning-procurement-radar 精选机房精密空调商机。"
